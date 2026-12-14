@@ -178,7 +178,25 @@
     {
       "name": "Technologies",
       "icon": "fa-solid fa-hashtag",
-      "keywords": ["MongoDB", "Neo4J", "Reddis", "Postgre SQL", "My SQL", "Oracle SQL", "Django", "Angular", "React", "SpringBoot", "MyBatis", "JIRA", "Confluence", "Klocwork", "Orange3", "Gurobi", "Git"]
+      "keywords": [
+        "MongoDB",
+        "Neo4J",
+        "Reddis",
+        "Postgre SQL",
+        "My SQL",
+        "Oracle SQL",
+        "Django",
+        "Angular",
+        "React",
+        "SpringBoot",
+        "MyBatis",
+        "JIRA",
+        "Confluence",
+        "Klocwork",
+        "Orange3",
+        "Gurobi",
+        "Git"
+      ]
     },
     {
       "name": "Topics",
